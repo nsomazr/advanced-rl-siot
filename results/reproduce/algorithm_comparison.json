@@ -1,0 +1,23 @@
+{
+  "CA-DRL": {
+    "average_delay": 0.49334548131971695,
+    "average_reward": -42111.08,
+    "average_throughput": 222.98019,
+    "improvement_over_fcfs": 54.737216557787825,
+    "improvement_over_random_access": 60.385346331526016
+  },
+  "FCFS": {
+    "average_delay": 1.0899583361893335,
+    "average_reward": -774.3124867824018,
+    "average_throughput": 54.10389778579595,
+    "improvement_over_fcfs": 0.0,
+    "improvement_over_random_access": 0.0
+  },
+  "Random Access": {
+    "average_delay": 1.2453610864515259,
+    "average_reward": -909.3924824422992,
+    "average_throughput": 47.11654988169581,
+    "improvement_over_fcfs": 0.0,
+    "improvement_over_random_access": 0.0
+  }
+}

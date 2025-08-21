@@ -1,0 +1,21 @@
+{
+  "experiment_type": "Enhanced Single Satellite DDQN vs PPO",
+  "timestamp": "2025-08-21 14:29:17",
+  "results": {
+    "DDQN": {
+      "average_transmission_delay": 0.2870311638459696,
+      "average_reward": -42988.62,
+      "average_throughput": 222.37650000000002
+    },
+    "PPO": {
+      "average_transmission_delay": 0.0056979074620128935,
+      "average_reward": -52734.66,
+      "average_throughput": 221.06029999999998
+    }
+  },
+  "performance_comparison": {
+    "best_delay": "PPO",
+    "best_reward": "DDQN",
+    "best_throughput": "DDQN"
+  }
+}

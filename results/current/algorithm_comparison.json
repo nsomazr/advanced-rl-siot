@@ -1,0 +1,16 @@
+{
+  "DDQN": {
+    "average_delay": 0.2870311638459696,
+    "average_reward": -42988.62,
+    "average_throughput": 222.37650000000002,
+    "improvement_over_fcfs": 0.0,
+    "improvement_over_random_access": 0.0
+  },
+  "PPO": {
+    "average_delay": 0.0056979074620128935,
+    "average_reward": -52734.66,
+    "average_throughput": 221.06029999999998,
+    "improvement_over_fcfs": 0.0,
+    "improvement_over_random_access": 0.0
+  }
+}

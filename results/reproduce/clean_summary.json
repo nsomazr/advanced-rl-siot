@@ -1,0 +1,26 @@
+{
+  "experiment_type": "CA-DRL Reproduction vs Baselines",
+  "timestamp": "2025-08-21 15:12:31",
+  "results": {
+    "CA-DRL": {
+      "average_transmission_delay": 0.49334548131971695,
+      "average_reward": -42111.08,
+      "average_throughput": 222.98019
+    },
+    "FCFS": {
+      "average_transmission_delay": 1.0899583361893335,
+      "average_reward": -774.3124867824018,
+      "average_throughput": 54.10389778579595
+    },
+    "Random Access": {
+      "average_transmission_delay": 1.2453610864515259,
+      "average_reward": -909.3924824422992,
+      "average_throughput": 47.11654988169581
+    }
+  },
+  "performance_comparison": {
+    "best_delay": "CA-DRL",
+    "best_reward": "FCFS",
+    "best_throughput": "CA-DRL"
+  }
+}
